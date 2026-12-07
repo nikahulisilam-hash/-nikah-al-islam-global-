@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";export default function manifest():MetadataRoute.Manifest{return {name:"NIKAH AL-ISLAM GLOBAL",short_name:"Nikah Islam",start_url:"/",display:"standalone",background_color:"#fbfaf6",theme_color:"#145c3a",lang:"ha"}}
