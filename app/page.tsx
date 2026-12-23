@@ -46,9 +46,8 @@ export default function Home() {
           kariyar masu amfani da duba dokoki.
         </p>
 
-        <p className="muted">
-          Source code ne; ba a haɗa database ko wallafa shi a intanet ba tukuna.
-        </p>
+        
+
       </main>
     </>
   );
