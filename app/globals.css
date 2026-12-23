@@ -45,3 +45,25 @@ header {
 .gold {
   color: var(--gold);
 }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: var(--green);
+  color: white;
+  font-weight: bold;
+}
+
+.btn.secondary {
+  background: var(--gold);
+  color: #183528;
+}
