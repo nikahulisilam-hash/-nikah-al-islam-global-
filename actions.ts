@@ -1,6 +1,6 @@
 "use server";
 import {redirect} from "next/navigation";
-import {createClient} from "@/lib/supabase/server";
+import {createClient} from "./server";
 export async function signUp(formData:FormData) {
  const email=String(formData.get("email")||"").trim(), password=String(formData.get("password")||""), dob=String(formData.get("date_of_birth")||"");
  if(!email||password.length<12||!dob||formData.get("adult_confirmation")!=="on") redirect("/signup?error=check");
