@@ -1,16 +1,23 @@
 
 import { signIn } from "../../actions";
 
-export default function LoginPage({
+export default async function LoginPage({
   searchParams,
 }: {
   searchParams: Promise<{ error?: string }>;
+  
 }) {
-  return (
-    <main>
+  const params = await searchParams;
+
+  return (    <main>
       <h1 className="text-2xl font-bold text-green-800">
         Shiga Asusu
       </h1>
+    {params.error === "invalid" && (
+  <p className="text-red-600">
+    Imel ko kalmar sirri ba daidai ba ne.
+  </p>
+)}
 
       <p>
         Shiga asusunka ta hanyar imel da kalmar sirri.
@@ -41,6 +48,17 @@ export default function LoginPage({
           Shiga
         </button>
       </form>
+      
+<p className="mt-4 text-center">
+  Ba ka da asusu?{" "}
+  <a
+    href="/signup"
+    className="font-bold text-green-800 underline"
+  >
+    Kirkiri Asusu
+  </a>
+</p>
+      
     </main>
   );
 }
