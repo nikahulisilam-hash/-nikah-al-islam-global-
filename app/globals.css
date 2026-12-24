@@ -1,5 +1,4 @@
 
-
 :root {
   --green: #145c3a;
   --gold: #d4af37;
@@ -30,6 +29,53 @@ a {
 
 button {
   cursor: pointer;
+  font: inherit;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #cbd5ce;
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+}
+
+main {
+  width: min(100% - 32px, 520px);
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+form label {
+  display: block;
+  line-height: 1.6;
+}
+
+form input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+  margin-right: 8px;
+}
+
+form button {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--green);
+  color: white;
+  font-weight: bold;
 }
 
 .container {
@@ -45,6 +91,7 @@ header {
 .gold {
   color: var(--gold);
 }
+
 .actions {
   display: flex;
   flex-wrap: wrap;
